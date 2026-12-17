@@ -1,0 +1,12 @@
+---
+title: "No path found"
+toc: false
+---
+
+Your request went out on every hop we've got, and nothing answered. This page might be out of range, powered off, or it never existed.
+
+Try one of these nodes instead:
+
+- [Mesh Primer home](/)
+- [Documentation](/user-guide/)
+- [Resources](/resources.html)

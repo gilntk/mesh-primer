@@ -3,11 +3,26 @@ project:
 
 website:
   title: "Mesh Primer"
+  llms-txt: true
   navbar:
+    search: true
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+      - text: Documentation
+        menu:
+          - text: User Guide
+            href: /user-guide/
+      - href: resources.qmd
+        text: Resources
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/gilntk/mesh-primer
+        aria-label: GitHub repository
+  page-footer:
+    left: "Maintained by Gil Yaker"
+    center: "Content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code [MIT](https://github.com/gilntk/mesh-primer/blob/main/LICENSE)"
+    right: "Not an official MeshCore project."
 
 format:
   html:
