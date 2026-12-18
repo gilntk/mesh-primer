@@ -1,7 +1,65 @@
 ---
-title: "Mesh Primer"
+pagetitle: "Mesh Primer"
+page-layout: custom
+title-block-style: none
+toc: false
 ---
 
-This is a Quarto website.
+::: {.mp-hero}
+::: {.mp-container .mp-hero-inner}
+::: {.mp-hero-text}
+[A learning center for MeshCore]{.mp-kicker}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+# {{< var site-name >}} {.unnumbered .unlisted}
+
+::: {.mp-lead}
+Learn the MeshCore app step by step, from getting your radio on the mesh to everything you can do once you're there.
+:::
+
+::: {.mp-buttons}
+[Get started](/user-guide/docs/get-started.html){.mp-btn .mp-btn-primary}
+[Browse documentation](/user-guide/){.mp-btn .mp-btn-secondary}
+:::
+:::
+
+::: {.mp-hero-art}
+<img src="images/hero-mesh.svg" alt="">
+:::
+:::
+:::
+
+::: {.mp-container .mp-featured}
+## Featured {.unnumbered .unlisted}
+
+::: {.mp-cards}
+::: {.mp-card}
+[User Guide]{.mp-card-label}
+
+[Get started]{.mp-card-title}
+
+Set up your radio and the app, and send your first message.
+
+[Start here →](/user-guide/docs/get-started.html){.mp-card-link .stretched-link}
+:::
+
+::: {.mp-card}
+[User Guide]{.mp-card-label}
+
+[Chat with users]{.mp-card-title}
+
+Join channels, set up a private channel, and send direct messages.
+
+[Read the chapter →](/user-guide/docs/chat-with-users.html){.mp-card-link .stretched-link}
+:::
+
+::: {.mp-card}
+[PDF]{.mp-card-label}
+
+[Take it with you]{.mp-card-title}
+
+The whole MeshCore User Guide as a PDF to read offline.
+
+[Download the PDF →](/user-guide/MeshCore-User-Guide.pdf){.mp-card-link .stretched-link data-goatcounter-click="pdf-home-card" data-goatcounter-title="Download MeshCore User Guide PDF"}
+:::
+:::
+:::

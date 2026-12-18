@@ -1,10 +1,18 @@
 project:
   type: website
+  resources:
+    - favicon.ico
 
 website:
   title: "Mesh Primer"
-  llms-txt: true
+  favicon: images/favicon.svg
+  open-graph:
+    image: images/social-card.png
+    image-width: 1200
+    image-height: 630
   navbar:
+    logo: images/logo.svg
+    logo-alt: "Mesh Primer logo"
     search: true
     left:
       - text: Documentation
@@ -22,7 +30,7 @@ website:
   page-footer:
     left: "Maintained by Gil Yaker"
     center: "Content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code [MIT](https://github.com/gilntk/mesh-primer/blob/main/LICENSE)"
-    right: "Not an official MeshCore project."
+    right: "[Not an official MeshCore project.](/about.html)"
 
 format:
   html:
@@ -30,6 +38,14 @@ format:
       - cosmo
       - brand
     css: styles.css
+    include-in-header:
+      text: |
+        <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+        <script data-goatcounter="https://meshcore.goatcounter.com/count"
+                async src="//gc.zgo.at/count.js"></script>
     toc: true
 
 

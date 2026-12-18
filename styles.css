@@ -1,1 +1,187 @@
-/* css styles */
+/* Mesh Primer site styles.
+   Brand colors: blue #1d5c8a (nodes, secondary actions),
+   orange steps #FDBA74 #FB923C #F97316 #EA580C #C2410C (mesh links, accents),
+   deep orange #C2410C for orange text and buttons (readable on white). */
+
+:root {
+  --mp-blue: #1d5c8a;
+  --mp-orange: #f97316;
+  --mp-orange-deep: #c2410c;
+  --mp-orange-deeper: #9a3412;
+  --mp-ink: #1f2328;
+  --mp-body: #3d444d;
+  --mp-muted: #57606a;
+  --mp-border: #d0d7de;
+  --mp-tint: #f6f8fa;
+  --mp-display: "Space Grotesk", Inter, system-ui, sans-serif;
+}
+
+/* ---- Navbar ---- */
+.navbar-brand .navbar-title {
+  font-family: var(--mp-display);
+  font-weight: 600;
+}
+.navbar-logo {
+  height: 32px;
+  max-height: 32px;
+  width: auto;
+}
+
+/* ---- Home page ---- */
+.mp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+  box-sizing: border-box;
+}
+
+.mp-hero {
+  background: var(--mp-tint);
+  border-bottom: 1px solid var(--mp-border);
+}
+.mp-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 48px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+.mp-hero-text {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+.mp-hero-art {
+  flex: 1 1 360px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+.mp-hero-art img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.mp-kicker {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mp-orange-deep);
+  margin-bottom: 12px;
+}
+.mp-hero-text h1 {
+  font-family: var(--mp-display);
+  font-size: 4rem;
+  line-height: 1.05;
+  font-weight: 700;
+  color: var(--mp-ink);
+  margin: 0 0 20px;
+  border: none;
+}
+.mp-lead p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--mp-body);
+  max-width: 520px;
+}
+
+.mp-buttons p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 0;
+}
+.mp-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.mp-btn-primary {
+  background: var(--mp-orange-deep);
+  color: #ffffff;
+}
+.mp-btn-primary:hover {
+  background: var(--mp-orange-deeper);
+  color: #ffffff;
+}
+.mp-btn-secondary {
+  background: #ffffff;
+  border: 1.5px solid var(--mp-blue);
+  color: var(--mp-blue);
+}
+.mp-btn-secondary:hover {
+  background: #eef4f9;
+  color: var(--mp-blue);
+}
+
+.mp-featured {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.mp-featured h2 {
+  font-family: var(--mp-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 20px;
+  border: none;
+}
+.mp-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.mp-card {
+  position: relative; /* lets .stretched-link make the whole card clickable */
+  border: 1px solid var(--mp-border);
+  border-top: 4px solid var(--mp-orange);
+  border-radius: 12px;
+  padding: 22px 24px;
+  background: #ffffff;
+}
+.mp-card:hover {
+  border-color: var(--mp-orange);
+}
+.mp-card p {
+  margin: 0 0 8px;
+  color: var(--mp-body);
+}
+.mp-card-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mp-muted);
+}
+.mp-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--mp-ink);
+}
+.mp-card-link {
+  font-weight: 600;
+  color: var(--mp-orange-deep);
+  text-decoration: none;
+}
+
+/* Phones: smaller headline, smaller mesh art below the buttons. */
+@media (max-width: 600px) {
+  .mp-hero-inner {
+    gap: 24px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .mp-hero-text h1 {
+    font-size: 2.75rem;
+  }
+  .mp-hero-art img {
+    max-width: 220px;
+  }
+}
