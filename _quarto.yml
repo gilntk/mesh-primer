@@ -5,15 +5,18 @@ project:
 
 website:
   title: "Mesh Primer"
+  site-url: https://mesh-primer.netlify.app
   favicon: images/favicon.svg
   open-graph:
-    image: images/social-card.png
+    image: images/link-preview.png
     image-width: 1200
     image-height: 630
   navbar:
     logo: images/logo.svg
     logo-alt: "Mesh Primer logo"
-    search: true
+    # Hidden until Algolia DocSearch is set up, because Quarto's search
+    # can't find guide pages. The guide keeps its own search.
+    search: false
     left:
       - text: Documentation
         menu:
@@ -47,6 +50,7 @@ format:
         <script data-goatcounter="https://meshcore.goatcounter.com/count"
                 async src="//gc.zgo.at/count.js"></script>
     toc: true
+    canonical-url: true
 
 
 

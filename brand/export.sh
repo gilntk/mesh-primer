@@ -5,7 +5,7 @@
 # Needs:
 #   rsvg-convert   brew install librsvg
 #   ImageMagick    brew install imagemagick
-#   Fonts for the social card: Space Grotesk and Inter
+#   Fonts for the link preview image: Space Grotesk and Inter
 #                  brew install --cask font-space-grotesk font-inter
 #
 # Outputs are committed, so the publish build needs none of these tools.
@@ -25,8 +25,8 @@ cp brand/logo.svg       images/logo.svg
 cp brand/logo-small.svg images/favicon.svg
 cp brand/hero-mesh.svg  images/hero-mesh.svg
 
-# Social card: the image shown when a link is shared (Facebook, Discord, and so on).
-rsvg-convert -w 1200 -h 630 brand/social-card.svg -o images/social-card.png
+# Link preview image, shown when a link is shared (Facebook, Discord, and so on).
+rsvg-convert -w 1200 -h 630 brand/link-preview.svg -o images/link-preview.png
 
 # Home screen icon for iPhone and iPad: 180 px, opaque white background.
 rsvg-convert -w 140 -h 140 brand/logo-small.svg -o "$tmp/touch.png"
@@ -39,4 +39,4 @@ rsvg-convert -w 512 -h 512 brand/logo.svg -o images/logo-512.png
 for s in 16 32 48; do rsvg-convert -w $s -h $s brand/logo-small.svg -o "$tmp/fav-$s.png"; done
 $IM "$tmp/fav-16.png" "$tmp/fav-32.png" "$tmp/fav-48.png" favicon.ico
 
-echo "Exported: images/{logo.svg,favicon.svg,hero-mesh.svg,social-card.png,apple-touch-icon.png,logo-512.png} and favicon.ico"
+echo "Exported: images/{logo.svg,favicon.svg,hero-mesh.svg,link-preview.png,apple-touch-icon.png,logo-512.png} and favicon.ico"

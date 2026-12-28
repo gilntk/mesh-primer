@@ -1,0 +1,18 @@
+# Netlify settings for the Mesh Primer site. The first matching rule wins,
+# so keep specific rules above general ones.
+
+# The User Guide PDF is on the guide's GitHub release. Send readers straight
+# there, so the download doesn't use Netlify bandwidth.
+[[redirects]]
+  from = "/user-guide/MeshCore-User-Guide.pdf"
+  to = "https://github.com/gilntk/meshcore-user-guides/releases/latest/download/MeshCore-User-Guide.pdf"
+  status = 302
+
+# Serve the User Guide from its own Netlify site. The header tells that site
+# the request came from here, so it won't redirect it back.
+[[redirects]]
+  from = "/user-guide/*"
+  to = "https://meshcore-ug.netlify.app/:splat"
+  status = 200
+  force = true
+  headers = {X-Mesh-Primer = "true"}

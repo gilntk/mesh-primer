@@ -1,3 +1,53 @@
 ---
 title: "Resources"
 ---
+
+## Official MeshCore sites
+
+- [MeshCore](https://meshcore.io)
+- [Documentation](https://docs.meshcore.io)
+- [FAQ](https://docs.meshcore.io/faq)
+- [Web flasher](https://flasher.meshcore.io)
+- [Map](https://map.meshcore.io)
+- [Blog](https://blog.meshcore.io)
+
+## Local groups
+
+- [Find My Mesh](https://findmymesh.com/directory) (United States)
+- [MeshCore Canada](https://meshcore.ca/provinces/)
+
+## Hardware vendors
+
+- [Elecrow](https://www.elecrow.com/)
+- [Heltec](https://heltec.org/)
+- [LILYGO](https://lilygo.cc/)
+- [RAKwireless](https://store.rakwireless.com/)
+- [Seeed Studio](https://www.seeedstudio.com/)
+
+## Alternative clients
+
+- [MeshCore Open](https://github.com/zjs81/meshcore-open) (Android, iOS, Linux, macOS, Windows)
+- [MeshCore One](https://github.com/Avi0n/MeshCoreOne) (iOS, iPadOS, macOS)
+- [MeshCore TEAM](https://github.com/tmacinc/MeshCore-TEAM) (cross-platform)
+- [Offband MeshCore](https://github.com/OffbandMesh/meshcore-client) (cross-platform)
+- [mesh-client](https://github.com/Colorado-Mesh/mesh-client) (desktop)
+- [wadamesh](https://www.wadamesh.com/) (firmware that runs on the radio itself, no phone needed)
+
+## Observability projects
+
+- [CoreScope](https://github.com/Kpa-clawbot/CoreScope)
+- [MeshCore Analyzer](https://analyzer.letsmesh.net/)
+- [MeshCore Beacon](https://github.com/MeshCore-Beacon/beacon-server)
+- [Mesh Health Check](https://github.com/yellowcooln/meshcore-health-check)
+- [MeshCore MQTT Live Map](https://github.com/yellowcooln/meshcore-mqtt-live-map)
+- [MeshMonitor](https://meshmonitor.org/)
+
+## More projects
+
+- [MeshCore projects on GitHub](https://github.com/topics/meshcore)
+
+## Ham radio associations
+
+- [ARRL](https://www.arrl.org) (United States)
+- [Radio Amateurs of Canada](https://www.rac.ca)
+- [Federación Mexicana de Radioexperimentadores](https://fmre.mx/) (Mexico, in Spanish)

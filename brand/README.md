@@ -13,7 +13,7 @@ The SVG files in this folder are the masters. Every other format is made from th
 | `logo.svg` | The logo mark: a hexagon of 7 nodes with links in 5 orange steps. |
 | `logo-small.svg` | The simplified mark for small sizes (32 px and under): thicker lines, bigger nodes, 3 orange steps. |
 | `hero-mesh.svg` | The hero artwork: the logo's pattern grown into a hexagon with 3 nodes on a side. |
-| `social-card.svg` | The image shown when a link to the site is shared, 1200 × 630. |
+| `link-preview.svg` | The image shown when a link to the site is shared, 1200 × 630. |
 | `export.sh` | Renders the masters into the files below. |
 
 ### Exports (used by the site)
@@ -25,7 +25,7 @@ Run `./brand/export.sh` from the repo root. Outputs are committed, so the publis
 | `images/logo.svg` | The navbar logo, next to the site name. |
 | `images/favicon.svg` | The browser tab icon. |
 | `images/hero-mesh.svg` | The home page hero. |
-| `images/social-card.png` | The preview image when a link is shared on Facebook, Discord, and similar sites. |
+| `images/link-preview.png` | The preview image when a link is shared on Facebook, Discord, and similar sites. |
 | `images/apple-touch-icon.png` | The icon when someone adds the site to an iPhone or iPad home screen. |
 | `images/logo-512.png` | A square PNG for avatars, YouTube, and slides. |
 | `favicon.ico` | The tab icon for older browsers. |
@@ -62,7 +62,7 @@ Blue is the base and orange is the accent.
 ## Type
 
 - **Headings and the site name:** Space Grotesk, weight 600 or 700.
-- **Body text:** the Quarto theme's font (Cosmo). The social card uses Inter.
+- **Body text:** the Quarto theme's font (Cosmo). The link preview image uses Inter.
 
 ## Artwork
 
