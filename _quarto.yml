@@ -5,7 +5,7 @@ project:
 
 website:
   title: "Mesh Primer"
-  site-url: https://mesh-primer.netlify.app
+  site-url: https://meshprimer.com
   favicon: images/favicon.svg
   open-graph:
     image: images/link-preview.png

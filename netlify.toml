@@ -8,11 +8,9 @@
   to = "https://github.com/gilntk/meshcore-user-guides/releases/latest/download/MeshCore-User-Guide.pdf"
   status = 302
 
-# Serve the User Guide from its own Netlify site. The header tells that site
-# the request came from here, so it won't redirect it back.
+# Serve the User Guide from its own Netlify site.
 [[redirects]]
   from = "/user-guide/*"
-  to = "https://meshcore-ug.netlify.app/:splat"
+  to = "https://meshcore-ug.netlify.app/user-guide/:splat"
   status = 200
   force = true
-  headers = {X-Mesh-Primer = "true"}
